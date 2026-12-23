@@ -1,0 +1,160 @@
+.journey-card {
+  padding: 3rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 2.5rem;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    var(--bg-glass) 0%,
+    rgba(66, 217, 255, 0.04) 55%,
+    rgba(167, 139, 250, 0.06) 100%
+  );
+}
+
+.journey-desc {
+  font-size: 1.04rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.journey-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.pillar-item {
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.pillar-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-glow);
+  color: var(--accent-primary);
+}
+
+.pillar-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.15rem;
+}
+
+.pillar-detail {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Orbital Visual */
+.journey-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.orbit-system {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbit-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px dashed var(--border-strong);
+}
+
+.orbit-outer {
+  width: 270px;
+  height: 270px;
+  animation: spin-slow 24s linear infinite;
+}
+
+.orbit-mid {
+  width: 184px;
+  height: 184px;
+  border-color: var(--accent-secondary);
+  opacity: 0.85;
+  animation: spin-reverse 18s linear infinite;
+}
+
+.orbit-node {
+  position: absolute;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-primary);
+  box-shadow: var(--shadow-card);
+}
+
+.node-1 { top: -12px; left: 50%; transform: translateX(-50%); }
+.node-2 { bottom: -12px; left: 50%; transform: translateX(-50%); }
+.node-3 { left: -18px; top: 50%; transform: translateY(-50%); color: var(--accent-secondary); }
+.node-4 { right: -18px; top: 50%; transform: translateY(-50%); color: var(--accent-secondary); }
+
+.orbit-core {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  color: var(--text-on-accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 40px var(--accent-glow);
+}
+
+.orbit-core-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.orbit-core-sub {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spin-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@media (max-width: 960px) {
+  .journey-card {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+  }
+  .journey-pillars {
+    grid-template-columns: 1fr;
+  }
+}

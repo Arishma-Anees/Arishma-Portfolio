@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 852 >>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+18 TL
+(ARISHMA ANEES) Tj T*
+(Aspiring Full Stack Developer | Software Engineering Student) Tj T*
+(Email: arishmaanees@gmail.com | GitHub: https://github.com/Arishma-Anees) Tj T*
+() Tj T*
+([RESUME PLACEHOLDER]) Tj T*
+(Replace public/assets/resume/arishma-anees-resume.pdf with your final resume PDF.) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(- PECHS College: Intermediate - 1st Year \(Currently Studying\)) Tj T*
+(- Aptech Learning: Diploma in Software Engineering \(2 of 3 Years Completed\)) Tj T*
+(- ASF Public School: Matriculation \(90%\)) Tj T*
+() Tj T*
+(TECHNICAL SKILLS) Tj T*
+(Frontend: HTML5, CSS3, JavaScript, React.js, Bootstrap) Tj T*
+(Backend: PHP, Laravel, Node.js, Express.js) Tj T*
+(Database: MySQL, MongoDB, Microsoft SQL Server) Tj T*
+(Programming & Frameworks: C#, .NET | CMS & E-Commerce: WordPress, Shopify) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001144 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1214
+%%EOF

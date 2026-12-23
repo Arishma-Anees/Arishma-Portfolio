@@ -1,0 +1,486 @@
+.projects-bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.75rem;
+}
+
+.project-card {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  will-change: transform;
+}
+
+.project-card.project-featured {
+  grid-column: span 12;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+}
+
+.project-card.project-wide {
+  grid-column: span 6;
+}
+
+.project-visual {
+  position: relative;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--accent-glow), var(--accent-lavender-glow));
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 230px;
+}
+
+.project-card.project-featured .project-visual {
+  border-bottom: none;
+  border-right: 1px solid var(--border-subtle);
+  min-height: 290px;
+}
+
+.project-number {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--bg-glass-strong);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent-primary);
+  z-index: 2;
+}
+
+.project-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-meta-top {
+  margin-bottom: 0.5rem;
+}
+
+.project-category {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--accent-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.project-desc {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 1.35rem;
+  flex: 1;
+}
+
+.project-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech-pill {
+  padding: 0.3rem 0.72rem;
+  border-radius: 8px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.76rem;
+  font-weight: 500;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-sm {
+  padding: 0.6rem 1.05rem;
+  font-size: 0.85rem;
+  border-radius: 10px;
+}
+
+.btn-coming-soon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.58rem 1rem;
+  border-radius: 10px;
+  font-size: 0.83rem;
+  font-weight: 600;
+  background: var(--accent-glow);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-primary);
+}
+
+.btn-disabled-code {
+  opacity: 0.68;
+  cursor: not-allowed;
+}
+
+.btn-disabled-code:hover {
+  transform: none;
+  border-color: var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+/* Mockup Visuals */
+.mockup-canvas {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.mockup-browser-bar,
+.mockup-window-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.mockup-browser-bar span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-strong);
+}
+
+.mockup-url {
+  margin-left: 0.45rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.66rem;
+  color: var(--text-muted);
+  opacity: 0.85;
+}
+
+.mockup-window-bar {
+  justify-content: space-between;
+}
+
+.win-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.win-controls {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.win-controls span {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--border-strong);
+}
+
+.mockup-line {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--border-strong);
+}
+.mockup-line.lg { width: 82%; }
+.mockup-line.md { width: 65%; }
+.mockup-line.sm { width: 48%; }
+.mockup-line.xs { width: 60%; height: 5px; }
+
+.mockup-pill-tag {
+  display: inline-block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.58rem;
+  font-weight: 600;
+  padding: 0.18rem 0.45rem;
+  border-radius: 999px;
+  background: var(--accent-glow);
+  color: var(--accent-primary);
+  margin-bottom: 0.45rem;
+}
+
+/* Fashion Mockup */
+.mockup-fashion-body {
+  padding: 0.9rem;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+.mockup-fashion-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.mockup-btn-pill {
+  width: 54px;
+  height: 16px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+  margin-top: 0.25rem;
+}
+.mockup-fashion-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+.mockup-dress-card {
+  padding: 0.4rem;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.mockup-swatch {
+  height: 46px;
+  border-radius: 6px;
+}
+.mockup-swatch.s1 {
+  background: linear-gradient(135deg, rgba(66, 217, 255, 0.35), rgba(167, 139, 250, 0.35));
+}
+.mockup-swatch.s2 {
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.35), rgba(66, 99, 235, 0.35));
+}
+
+/* Health Mockup */
+.mockup-health-body {
+  padding: 0.9rem;
+}
+.mockup-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+.mockup-kpi {
+  padding: 0.45rem;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.kpi-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.kpi-dot.cyan { background: var(--accent-primary); }
+.kpi-dot.lav { background: var(--accent-secondary); }
+.mockup-chart-bars {
+  height: 72px;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.45rem;
+  padding: 0.5rem;
+  border-radius: 10px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+.mockup-chart-bars span {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(to top, var(--accent-primary), var(--accent-secondary));
+  opacity: 0.8;
+}
+
+/* Legal Mockup */
+.mockup-legal-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.mockup-legal-crest {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--accent-primary);
+  background: var(--accent-glow);
+  border: 1px solid var(--border-strong);
+}
+.mockup-legal-cols {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+}
+.mockup-legal-box {
+  height: 44px;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Travel Mockup */
+.mockup-travel-body {
+  padding: 0.9rem;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 0.6rem;
+}
+.mockup-travel-map {
+  position: relative;
+  height: 100px;
+  border-radius: 10px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+.map-pin {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  box-shadow: 0 0 0 4px var(--accent-glow);
+}
+.map-pin.p1 { top: 26%; left: 24%; }
+.map-pin.p2 { bottom: 24%; right: 22%; background: var(--accent-secondary); }
+.map-route {
+  position: absolute;
+  top: 32%;
+  left: 28%;
+  width: 48%;
+  height: 40%;
+  border-top: 2px dashed var(--accent-primary);
+  border-radius: 50%;
+  opacity: 0.6;
+}
+.mockup-travel-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.mockup-travel-card {
+  flex: 1;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Desktop Mockup */
+.mockup-desktop-body {
+  padding: 0.85rem;
+  display: grid;
+  grid-template-columns: 0.35fr 0.65fr;
+  gap: 0.6rem;
+  height: 120px;
+}
+.mockup-sidebar-nav {
+  padding: 0.5rem;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+.mockup-table-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+.mockup-table-row {
+  flex: 1;
+  border-radius: 6px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+}
+.mockup-table-row.head {
+  background: var(--accent-glow);
+  border-color: var(--border-strong);
+}
+
+/* Events Mockup */
+.mockup-events-body {
+  padding: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.mockup-events-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mockup-avatar-stack {
+  display: flex;
+}
+.mockup-avatar-stack span {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  border: 2px solid var(--bg-secondary);
+  margin-left: -6px;
+}
+.mockup-booth-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+.mockup-booth {
+  padding: 0.75rem 0.4rem;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+.mockup-booth.active {
+  border-color: var(--border-strong);
+  background: var(--accent-glow);
+  color: var(--accent-primary);
+}
+
+@media (max-width: 960px) {
+  .project-card,
+  .project-card.project-featured,
+  .project-card.project-wide {
+    grid-column: span 12;
+    grid-template-columns: 1fr;
+  }
+  .project-card.project-featured .project-visual {
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+    min-height: 220px;
+  }
+}

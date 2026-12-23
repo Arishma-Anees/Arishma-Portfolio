@@ -1,0 +1,128 @@
+.timeline-wrapper {
+  position: relative;
+  max-width: 860px;
+  margin: 0 auto;
+  padding-left: 3.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 19px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    var(--accent-primary),
+    var(--accent-secondary),
+    transparent
+  );
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -3.25rem;
+  top: 1.5rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px -4px var(--accent-glow);
+  z-index: 2;
+}
+
+.timeline-marker-ring {
+  position: absolute;
+  inset: -5px;
+  border-radius: 15px;
+  border: 1px solid var(--accent-glow);
+  pointer-events: none;
+}
+
+.timeline-marker-icon {
+  color: var(--accent-primary);
+}
+
+.timeline-card {
+  padding: 1.75rem 2rem;
+}
+
+.timeline-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-institution {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.25rem;
+}
+
+.timeline-program {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.timeline-badge {
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, var(--accent-glow), var(--accent-lavender-glow));
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.timeline-status {
+  font-size: 0.84rem;
+  color: var(--accent-secondary);
+  margin-bottom: 0.75rem;
+}
+
+.timeline-desc {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .timeline-wrapper {
+    padding-left: 2.5rem;
+  }
+  .timeline-line {
+    left: 15px;
+  }
+  .timeline-marker {
+    left: -2.5rem;
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+  }
+  .timeline-card {
+    padding: 1.35rem;
+  }
+  .timeline-card-top {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
